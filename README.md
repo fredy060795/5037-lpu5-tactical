@@ -1,4 +1,7 @@
-# LPU5 Tactical
+# LPU5 Tactical project is shut down and replacet by https://github.com/fredy060795/5036-TAKweb
+
+
+
 
 **Handbuch: [HANDBUCH.md](HANDBUCH.md)** – Start, Feldgeräte, ATAK-Integration, Videoanalyse,
 Funk-Mitschrift, TSL, Karten, Sicherheit. Regeln für Mitwirkende: [Regeln.md](Regeln.md),
